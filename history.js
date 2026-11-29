@@ -386,6 +386,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.3,
     "video_file": "podcast_ep43_20261128_083609.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 44,
+    "topic": "Die Kunst der mentalen Entfaltung: Wie wir unser volles Potenzial freisetzen",
+    "date": "2026-11-29T08:22:55.815434",
+    "duration_sec": 1373.35,
+    "duration_min": 22.89,
+    "video_file": "podcast_ep44_20261129_081031.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
