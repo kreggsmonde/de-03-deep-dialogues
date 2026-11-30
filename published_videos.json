@@ -394,5 +394,14 @@
     "duration_min": 22.89,
     "video_file": "podcast_ep44_20261129_081031.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 45,
+    "topic": "Die Archäologie des Selbst: Schichten freilegen und verborgene Potenziale entdecken",
+    "date": "2026-11-30T09:33:18.771835",
+    "duration_sec": 1329.58,
+    "duration_min": 22.16,
+    "video_file": "podcast_ep45_20261130_091710.mp4",
+    "platform": "None"
   }
 ]
