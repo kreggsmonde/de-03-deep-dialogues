@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.16,
     "video_file": "podcast_ep45_20261130_091710.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "Navigating Uncertainty in Life",
+    "date": "2026-12-01T17:15:39.366037",
+    "duration_sec": 1384.01,
+    "duration_min": 23.07,
+    "video_file": "podcast_ep46_20261201_165320.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
