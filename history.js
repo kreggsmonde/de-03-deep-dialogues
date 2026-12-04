@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.54,
     "video_file": "podcast_ep47_20261202_221559.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "The Paradox of Choice in the Digital Era",
+    "date": "2026-12-04T01:58:41.290298",
+    "duration_sec": 1541.62,
+    "duration_min": 25.69,
+    "video_file": "podcast_ep48_20261204_013734.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
