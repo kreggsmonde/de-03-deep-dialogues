@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.69,
     "video_file": "podcast_ep48_20261204_013734.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Die Kunst der stillen Rebellion: Wie wir uns von inneren Ketten befreien und authentisch wachsen",
+    "date": "2026-12-05T09:00:06.184210",
+    "duration_sec": 1380.6,
+    "duration_min": 23.01,
+    "video_file": "podcast_ep49_20261205_083916.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
