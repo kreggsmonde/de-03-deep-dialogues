@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.01,
     "video_file": "podcast_ep49_20261205_083916.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "Die Kunst der mentalen Resilienz: Innere Stärke im Angesicht ständiger Veränderung",
+    "date": "2026-12-06T08:41:07.348467",
+    "duration_sec": 1339.99,
+    "duration_min": 22.33,
+    "video_file": "podcast_ep50_20261206_082447.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
