@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.33,
     "video_file": "podcast_ep50_20261206_082447.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "Die Kunst der mentalen Kartografie: Innere Welten erkunden und gestalten",
+    "date": "2026-12-07T09:35:11.031471",
+    "duration_sec": 1272.58,
+    "duration_min": 21.21,
+    "video_file": "podcast_ep51_20261207_091610.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
