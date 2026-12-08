@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.21,
     "video_file": "podcast_ep51_20261207_091610.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "Die Kunst der mentalen Festung: Gedanken als Wächter unserer Realität",
+    "date": "2026-12-08T11:46:26.885421",
+    "duration_sec": 1253.57,
+    "duration_min": 20.89,
+    "video_file": "podcast_ep52_20261208_113100.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
