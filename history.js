@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.73,
     "video_file": "podcast_ep53_20261209_121201.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "Die Kunst der mentalen Ökonomie: Kognitive Energie klug investieren",
+    "date": "2026-12-10T15:40:06.279442",
+    "duration_sec": 1490.95,
+    "duration_min": 24.85,
+    "video_file": "podcast_ep54_20261210_152053.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
