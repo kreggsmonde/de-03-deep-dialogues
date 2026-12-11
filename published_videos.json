@@ -484,5 +484,14 @@
     "duration_min": 24.85,
     "video_file": "podcast_ep54_20261210_152053.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "Die Kunst des bewussten Vergessens: Loslassen, um Raum für Neues zu schaffen",
+    "date": "2026-12-11T16:19:18.416942",
+    "duration_sec": 1325.45,
+    "duration_min": 22.09,
+    "video_file": "podcast_ep55_20261211_155824.mp4",
+    "platform": "None"
   }
 ]
