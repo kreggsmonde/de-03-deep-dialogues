@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.09,
     "video_file": "podcast_ep55_20261211_155824.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "Die Kunst der mentalen Erosion: Wie wir uns selbst untergraben und wie wir das Fundament stärken",
+    "date": "2026-12-12T15:27:52.474923",
+    "duration_sec": 1438.78,
+    "duration_min": 23.98,
+    "video_file": "podcast_ep56_20261212_151354.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
