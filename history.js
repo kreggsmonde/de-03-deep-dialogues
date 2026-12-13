@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.98,
     "video_file": "podcast_ep56_20261212_151354.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "Die Kunst der mentalen Archeologie: Schichten unseres Unbewussten freilegen und neu deuten",
+    "date": "2026-12-13T14:13:45.496875",
+    "duration_sec": 1339.92,
+    "duration_min": 22.33,
+    "video_file": "podcast_ep57_20261213_140051.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
