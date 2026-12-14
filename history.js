@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.33,
     "video_file": "podcast_ep57_20261213_140051.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "Die Kunst der inneren Archäologie: Schichten unseres Unbewussten freilegen und neu deuten",
+    "date": "2026-12-14T15:21:01.920420",
+    "duration_sec": 1347.96,
+    "duration_min": 22.47,
+    "video_file": "podcast_ep58_20261214_150428.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
