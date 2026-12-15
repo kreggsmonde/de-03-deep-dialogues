@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.47,
     "video_file": "podcast_ep58_20261214_150428.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "Die Kunst der mentalen Tarnung: Wie wir uns vor innerer Selbstsabotage schützen",
+    "date": "2026-12-15T20:13:36.534215",
+    "duration_sec": 1294.2,
+    "duration_min": 21.57,
+    "video_file": "podcast_ep59_20261215_195701.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
