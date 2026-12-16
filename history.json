@@ -529,5 +529,14 @@
     "duration_min": 21.57,
     "video_file": "podcast_ep59_20261215_195701.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "Die Kunst der inneren Ökonomie: Kognitive Energie klug investieren, statt sie zu verschwenden",
+    "date": "2026-12-16T12:16:10.304923",
+    "duration_sec": 1359.82,
+    "duration_min": 22.66,
+    "video_file": "podcast_ep60_20261216_115945.mp4",
+    "platform": "None"
   }
 ]
