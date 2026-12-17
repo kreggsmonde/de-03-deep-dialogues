@@ -538,5 +538,14 @@
     "duration_min": 22.66,
     "video_file": "podcast_ep60_20261216_115945.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "Die Kunst der inneren Stille: Wie wir dem Lärm der Gedanken entkommen und Klarheit finden",
+    "date": "2026-12-17T07:02:41.993269",
+    "duration_sec": 1472.4,
+    "duration_min": 24.54,
+    "video_file": "podcast_ep61_20261217_064807.mp4",
+    "platform": "None"
   }
 ]
