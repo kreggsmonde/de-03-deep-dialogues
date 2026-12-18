@@ -547,5 +547,14 @@
     "duration_min": 24.54,
     "video_file": "podcast_ep61_20261217_064807.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "Die Kunst des unsichtbaren Segels: Wie wir Widerstände in Rückenwind verwandeln",
+    "date": "2026-12-18T06:21:34.579233",
+    "duration_sec": 1350.14,
+    "duration_min": 22.5,
+    "video_file": "podcast_ep62_20261218_060455.mp4",
+    "platform": "None"
   }
 ]
