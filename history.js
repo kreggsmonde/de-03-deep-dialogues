@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.5,
     "video_file": "podcast_ep62_20261218_060455.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "Die Kunst der mentalen Verankerung: Stabilität in turbulenten Zeiten meistern",
+    "date": "2026-12-19T06:03:24.708842",
+    "duration_sec": 1292.04,
+    "duration_min": 21.53,
+    "video_file": "podcast_ep63_20261219_055117.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
