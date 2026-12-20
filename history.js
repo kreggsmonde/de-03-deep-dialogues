@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.53,
     "video_file": "podcast_ep63_20261219_055117.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "Building Unbreakable Focus",
+    "date": "2026-12-20T06:00:33.063767",
+    "duration_sec": 1534.46,
+    "duration_min": 25.57,
+    "video_file": "podcast_ep64_20261220_054840.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
