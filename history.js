@@ -575,6 +575,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.57,
     "video_file": "podcast_ep64_20261220_054840.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "The Architecture of Good Habits",
+    "date": "2026-12-21T06:57:27.779583",
+    "duration_sec": 1534.41,
+    "duration_min": 25.57,
+    "video_file": "podcast_ep65_20261221_064052.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
