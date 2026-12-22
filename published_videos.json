@@ -583,5 +583,14 @@
     "duration_min": 25.57,
     "video_file": "podcast_ep65_20261221_064052.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "Die Kunst der mentalen Brückenbauer: Gedankenverbindungen für Klarheit und Wachstum",
+    "date": "2026-12-22T07:28:12.193381",
+    "duration_sec": 1270.94,
+    "duration_min": 21.18,
+    "video_file": "podcast_ep66_20261222_071233.mp4",
+    "platform": "None"
   }
 ]
