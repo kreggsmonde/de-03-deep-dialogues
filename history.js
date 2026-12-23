@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.18,
     "video_file": "podcast_ep66_20261222_071233.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "Die Kunst der selektiven Wahrnehmung: Meistere, worauf dein Geist sich fokussiert",
+    "date": "2026-12-23T07:02:59.152202",
+    "duration_sec": 1246.85,
+    "duration_min": 20.78,
+    "video_file": "podcast_ep67_20261223_064753.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
