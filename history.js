@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.9,
     "video_file": "podcast_ep68_20261224_065552.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "Die Kunst der mentalen Architekturnutzung: Fundamente für nachhaltigen Erfolg legen",
+    "date": "2026-12-25T07:31:43.748301",
+    "duration_sec": 1346.11,
+    "duration_min": 22.44,
+    "video_file": "podcast_ep69_20261225_071511.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
