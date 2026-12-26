@@ -619,5 +619,14 @@
     "duration_min": 22.44,
     "video_file": "podcast_ep69_20261225_071511.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "Die Kunst der mentalen Frequenzweiche: Wie wir den Lärm der Ablenkung filtern und tiefen Fokus kultivieren",
+    "date": "2026-12-26T07:13:44.637211",
+    "duration_sec": 1366.68,
+    "duration_min": 22.78,
+    "video_file": "podcast_ep70_20261226_065337.mp4",
+    "platform": "None"
   }
 ]
