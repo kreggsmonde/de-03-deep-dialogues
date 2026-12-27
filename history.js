@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.78,
     "video_file": "podcast_ep70_20261226_065337.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "Die Kunst der mentalen Geräuschunterdrückung: Lärm filtern, Fokus schärfen, innere Ruhe finden",
+    "date": "2026-12-27T07:02:29.553062",
+    "duration_sec": 1434.96,
+    "duration_min": 23.92,
+    "video_file": "podcast_ep71_20261227_064547.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
