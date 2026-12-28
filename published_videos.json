@@ -637,5 +637,14 @@
     "duration_min": 23.92,
     "video_file": "podcast_ep71_20261227_064547.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "Die Kunst der mentalen Zeitreise: Die Vergangenheit verstehen und die Zukunft gestalten",
+    "date": "2026-12-28T07:54:54.117734",
+    "duration_sec": 1367.02,
+    "duration_min": 22.78,
+    "video_file": "podcast_ep72_20261228_073744.mp4",
+    "platform": "None"
   }
 ]
