@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.78,
     "video_file": "podcast_ep72_20261228_073744.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "Die Kunst der mentalen Filterung: Den ständigen Informationsfluss zähmen und Klarheit gewinnen",
+    "date": "2026-12-29T08:09:40.184156",
+    "duration_sec": 1351.25,
+    "duration_min": 22.52,
+    "video_file": "podcast_ep73_20261229_074950.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
