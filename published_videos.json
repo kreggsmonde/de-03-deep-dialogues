@@ -655,5 +655,14 @@
     "duration_min": 22.52,
     "video_file": "podcast_ep73_20261229_074950.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "Die Kunst der mentalen Tarnung: Gedanken als Schutzschild vor Selbstsabotage",
+    "date": "2026-12-30T07:46:33.685468",
+    "duration_sec": 1343.26,
+    "duration_min": 22.39,
+    "video_file": "podcast_ep74_20261230_073048.mp4",
+    "platform": "None"
   }
 ]
