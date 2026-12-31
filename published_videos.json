@@ -664,5 +664,14 @@
     "duration_min": 22.39,
     "video_file": "podcast_ep74_20261230_073048.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "Die Kunst der mentalen Entschlackung: Ballast abwerfen für mehr Klarheit und Tatkraft",
+    "date": "2026-12-31T07:54:25.804707",
+    "duration_sec": 1501.54,
+    "duration_min": 25.03,
+    "video_file": "podcast_ep75_20261231_073456.mp4",
+    "platform": "None"
   }
 ]
