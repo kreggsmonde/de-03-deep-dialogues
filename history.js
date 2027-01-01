@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.03,
     "video_file": "podcast_ep75_20261231_073456.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "Die Kunst der inneren Gelassenheit: Meistere den Sturm, finde deinen Anker",
+    "date": "2027-01-01T08:04:07.677715",
+    "duration_sec": 1360.54,
+    "duration_min": 22.68,
+    "video_file": "podcast_ep76_20270101_074805.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
