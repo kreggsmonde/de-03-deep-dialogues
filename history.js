@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.68,
     "video_file": "podcast_ep76_20270101_074805.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "Die Kunst der mentalen Entkopplung: Die Freiheit, sich nicht identifizieren zu müssen",
+    "date": "2027-01-02T07:40:44.972289",
+    "duration_sec": 1462.94,
+    "duration_min": 24.38,
+    "video_file": "podcast_ep77_20270102_072404.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
